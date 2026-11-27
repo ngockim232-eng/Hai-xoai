@@ -1,0 +1,6 @@
+{
+  "name": "Vườn Xoài May Mắn – Hái Xoài Gọi Tên",
+  "description": "Trò chơi gọi tên học sinh ngẫu nhiên tương tác trong khu vườn xoài hoạt hình 3D sinh động, mỗi quả xoài tương ứng duy nhất với một học sinh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
